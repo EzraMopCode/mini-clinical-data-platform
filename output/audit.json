@@ -1,0 +1,6252 @@
+{
+  "rejected_rows": [
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2344
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2345
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2347
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2348
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2349
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2350
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2351
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2394
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2395
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2397
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2398
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2399
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2400
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 2401
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8688
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8689
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8691
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8692
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8693
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8694
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 8695
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25393
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25394
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25396
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25397
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25398
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25399
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 25400
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32217
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32218
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32220
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32221
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32222
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32223
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 32224
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36628
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36629
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36631
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36632
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36633
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36634
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 36635
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64972
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64973
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64975
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64976
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64977
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64978
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 64979
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72850
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72851
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72853
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72854
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72855
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 72857
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74489
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74490
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74492
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74493
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74494
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74495
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 74496
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102840
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102841
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102843
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102844
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102845
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102846
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 102847
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121931
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121932
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121934
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121935
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121936
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121937
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 121938
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125811
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125812
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125814
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125815
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125816
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125817
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 125818
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151771
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151772
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151774
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151775
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151776
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151777
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151778
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151821
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151822
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151824
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151825
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151826
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151827
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 151828
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181038
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181039
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181041
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181042
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181043
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181044
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 181045
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185461
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185462
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185464
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185465
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185466
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185467
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 185468
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186188
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186189
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186191
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186192
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186193
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186194
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 186195
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198853
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198854
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198857
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198858
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198859
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 198860
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202771
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202772
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202774
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202775
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202776
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202777
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 202778
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213307
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213308
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213310
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213311
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213312
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213313
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 213314
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239355
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239356
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239359
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239360
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239361
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239363
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 239364
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240575
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240576
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240578
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240579
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240580
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240581
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240582
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240625
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240626
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240628
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240629
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240630
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240631
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 240632
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244581
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244582
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244583
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244584
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244585
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244586
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244587
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244588
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244642
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244643
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244645
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244646
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244647
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244648
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 244649
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259301
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259302
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259304
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259305
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259306
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259307
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 259308
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264804
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264805
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264807
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264808
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264809
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264810
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264811
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264854
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264855
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264857
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264858
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264859
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264860
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 264861
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267547
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267548
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267550
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267551
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267552
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267553
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 267554
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271563
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271564
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271566
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271567
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271568
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271569
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 271570
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279036
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279037
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279039
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279040
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279041
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279042
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 279043
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282338
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282339
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282341
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282342
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282343
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282344
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282345
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282388
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282389
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282391
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282392
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282393
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282394
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 282395
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285585
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285586
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285588
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285589
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285590
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285591
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 285592
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295857
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295859
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295860
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295861
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295862
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 295863
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298076
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298077
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298079
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298080
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298081
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298082
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 298083
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307878
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307879
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307881
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307882
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307883
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307884
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 307885
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335425
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335426
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335428
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335429
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335430
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335431
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 335432
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 344221
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353276
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353277
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353279
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353280
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353281
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353282
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 353283
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356852
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356853
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356855
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356857
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356858
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 356859
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364389
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364390
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364392
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364393
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364394
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364395
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364396
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364926
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364927
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364929
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364930
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364931
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364932
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 364933
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372710
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372711
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372713
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372714
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372715
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372716
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 372717
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374980
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374981
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374983
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374984
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374985
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374986
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 374987
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379242
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379243
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379245
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379246
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379247
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379248
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 379249
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383933
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383934
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383936
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383937
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383938
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383939
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 383940
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385953
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385954
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385956
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385957
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385958
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385959
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 385960
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399575
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399576
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399578
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399579
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399580
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399581
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 399582
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402438
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402439
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402441
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402442
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402443
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402444
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 402445
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407543
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407544
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407546
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407547
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407548
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407549
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407550
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407614
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407615
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407616
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407617
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407618
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407619
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407620
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 407621
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415576
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415577
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415579
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415580
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415581
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415582
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 415583
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416917
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416918
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416920
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416921
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416922
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416923
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 416924
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435679
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435680
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435682
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435683
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435684
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435685
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 435686
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437644
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437645
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437647
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437648
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437649
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437650
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 437651
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442089
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442090
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442092
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442093
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442094
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442095
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 442096
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444735
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444736
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444738
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444739
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444740
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444741
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444742
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444785
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444786
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444788
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444789
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444790
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444791
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 444792
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448961
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448962
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448964
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448965
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448966
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448967
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 448968
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472117
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472118
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472120
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472121
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472122
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472123
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 472124
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473685
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473686
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473688
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473689
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473690
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473691
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 473692
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488788
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488789
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488791
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488792
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488793
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488794
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488795
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488838
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488839
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488841
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488842
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488843
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488844
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 488845
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498467
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498468
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498470
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498471
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498472
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498473
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 498474
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500618
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500619
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500621
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500622
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500623
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500624
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 500625
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508018
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508019
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508021
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508022
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508023
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508024
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 508025
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531106
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531107
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531109
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531110
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531111
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531112
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531113
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531201
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531202
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531204
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531205
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531206
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531207
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531208
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531452
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531453
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531455
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531456
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531457
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531458
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 531459
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533984
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533985
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533987
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533988
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533989
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533990
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 533991
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538106
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538107
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538109
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538110
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538111
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538112
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 538113
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581834
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581835
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581837
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581838
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581839
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581840
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 581841
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583041
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583042
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583044
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583045
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583046
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583047
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 583048
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592728
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592730
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592734
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592736
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592738
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592740
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592742
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592831
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592834
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592838
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592840
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592842
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592844
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 592845
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596673
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596674
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596676
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596677
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596678
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596679
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596680
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596723
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596724
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596726
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596727
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596728
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596729
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 596730
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616440
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616441
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616443
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616444
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616445
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616446
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 616447
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625632
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625633
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625634
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625635
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625636
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625637
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625638
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 625639
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631835
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631836
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631838
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631839
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631840
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631841
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 631842
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635530
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635531
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635533
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635535
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635536
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635537
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 635539
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646268
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646269
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646271
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646272
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646273
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646274
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 646275
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656816
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656817
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656819
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656820
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656821
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656822
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 656823
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660501
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660502
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660504
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660505
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660506
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660507
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 660508
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664522
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664523
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664525
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664526
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664527
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664528
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664529
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664572
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664573
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664575
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664576
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664577
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664578
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 664579
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700348
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700349
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700351
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700352
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700353
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700354
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 700355
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711601
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711602
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711604
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711605
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711606
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711607
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711608
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711675
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711676
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711677
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711678
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711679
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711680
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711681
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711682
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711875
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711876
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711878
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711879
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711880
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711881
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 711882
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719414
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719415
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719417
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719418
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719419
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719420
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 719421
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729499
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729500
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729502
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729503
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729504
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729505
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 729506
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731551
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731552
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731554
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731555
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731556
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731557
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731558
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731602
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731603
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731605
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731606
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731607
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731608
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 731609
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744256
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744257
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744259
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744260
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744261
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744262
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 744263
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749817
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749818
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749820
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749821
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749822
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749823
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749824
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749867
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749868
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749870
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749871
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749872
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749873
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 749874
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766146
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766147
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766149
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766150
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766151
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766152
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 766153
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774372
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774373
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774375
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774376
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774377
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774378
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774379
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774423
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774424
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774426
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774427
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774428
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774429
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 774430
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783203
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783204
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783206
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783207
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783208
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783209
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783210
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783253
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783254
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783256
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783257
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783258
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783259
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 783260
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788486
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788487
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788489
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788490
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788491
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788492
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 788493
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794156
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794157
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794159
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794160
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794161
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794162
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794163
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794600
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794601
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794603
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794604
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794605
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794606
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 794607
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803695
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803696
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803698
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803699
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803700
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803701
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 803702
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806297
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806298
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806300
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806301
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806302
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806303
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 806304
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813225
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813226
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813228
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813229
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813230
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813231
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 813232
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817505
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817506
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817508
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817509
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817510
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817511
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817512
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817555
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817556
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817558
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817559
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817560
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817561
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 817562
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835025
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835026
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835029
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835031
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835032
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835033
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 835034
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851232
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851233
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851235
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851236
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851237
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851238
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 851239
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855363
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855364
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855366
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855367
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855368
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855369
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 855370
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882463
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882464
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882466
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882467
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882468
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882469
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882470
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882513
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882514
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882516
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882517
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882518
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882519
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 882520
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889749
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889750
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889752
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889753
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889754
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889755
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 889756
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890516
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890517
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890519
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890520
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890521
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890522
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 890523
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907834
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907835
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907837
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907838
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907839
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907840
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907841
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907904
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907905
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907907
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907908
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907909
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907910
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 907911
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940405
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940406
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940408
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940409
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940410
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940411
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 940412
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951383
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951384
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951386
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951387
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951388
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951389
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 951390
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964293
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964294
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964296
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964297
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964298
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964299
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 964300
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978159
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978160
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978161
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978162
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978163
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978164
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978165
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 978166
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996620
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996621
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996623
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996624
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996625
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996626
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 996627
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998065
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998066
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998068
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998069
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998070
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998071
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 998072
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003500
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003501
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003505
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003507
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003509
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003511
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003524
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003599
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003601
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003605
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003606
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003608
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003609
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1003610
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006618
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006619
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006621
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006622
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006623
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006624
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1006625
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010210
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010211
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010213
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010214
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010215
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010216
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1010217
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015050
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015051
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015053
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015054
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015055
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015056
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1015057
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030889
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030890
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030892
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030893
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030894
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030895
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1030896
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038081
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038082
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038084
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038085
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038086
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038087
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1038088
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042221
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042222
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042224
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042225
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042226
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042227
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1042228
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044751
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044752
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044754
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044755
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044756
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044757
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1044758
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070982
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070983
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070985
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070986
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070987
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070988
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1070989
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071889
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071890
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071892
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071893
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071894
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071895
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1071896
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115646
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115647
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115649
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115650
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115651
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115652
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1115653
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116893
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116894
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116896
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116897
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116898
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116899
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1116900
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120625
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120626
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120628
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120629
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120630
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120631
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1120632
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138356
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138357
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138359
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138360
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138361
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138362
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1138363
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147512
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147513
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147515
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147516
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147517
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147518
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147519
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147562
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147563
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147565
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147566
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147567
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147568
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147569
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147905
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147906
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147908
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147909
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147910
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147911
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1147912
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160277
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160278
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160280
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160281
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160282
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160283
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160284
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160327
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160328
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160330
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160331
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160332
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160333
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1160334
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164115
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164116
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164118
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164119
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164120
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164121
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164122
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164165
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164166
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164168
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164169
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164170
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164171
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1164172
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166740
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166741
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166743
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166744
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166745
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166746
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1166747
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168382
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168383
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168385
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168386
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168387
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168388
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1168389
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170663
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170664
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170666
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170667
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170668
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170669
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1170670
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175975
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175976
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175978
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175979
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175980
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175981
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1175982
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176025
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176026
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176028
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176029
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176030
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176031
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1176032
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208271
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208272
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208274
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208275
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208276
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208277
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1208278
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214872
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214873
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214875
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214876
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214877
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214878
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1214879
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220433
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220434
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220436
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220437
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220438
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220439
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1220440
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230103
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230104
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230106
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230107
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230108
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230109
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230110
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230154
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230155
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230156
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230157
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230158
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230159
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230160
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1230161
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1237517
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264964
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264965
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264967
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264968
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264969
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264970
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1264971
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265014
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265015
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265017
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265018
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265019
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265020
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1265021
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283615
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283616
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283618
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283619
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283620
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283621
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1283622
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308935
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308936
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308938
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308939
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308940
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308941
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1308942
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321067
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321068
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321070
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321071
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321072
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321073
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1321074
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325282
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325283
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325285
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325286
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325287
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325288
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1325289
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326211
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326212
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326214
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326215
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326216
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326217
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1326218
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355799
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355800
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355802
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355803
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355804
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355805
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355806
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355849
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355850
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355852
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355853
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355854
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355855
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1355856
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360342
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360343
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360345
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360346
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360347
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360348
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360349
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360403
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360404
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360405
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360406
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360407
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360408
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360409
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1360410
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375964
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375965
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375967
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375968
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375969
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375970
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1375971
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383811
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383812
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383814
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383815
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383816
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383817
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383818
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383881
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383882
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383884
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383885
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383886
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383887
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1383888
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394760
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394761
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394763
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394764
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394765
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394766
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394767
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394810
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394811
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394813
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394814
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394815
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394816
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1394817
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441486
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441487
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441489
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441490
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441491
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441492
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1441493
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456556
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456557
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456559
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456560
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456561
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456562
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1456563
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468502
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468503
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468505
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468506
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468507
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468508
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1468509
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475331
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475332
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475334
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475335
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475336
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475337
+    },
+    {
+      "file": "observations.csv",
+      "reason": "duplicate_row",
+      "row": 1475338
+    }
+  ],
+  "summary": {
+    "observations.csv:duplicate_row": 1249
+  }
+}

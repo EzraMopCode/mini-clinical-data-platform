@@ -1,0 +1,27 @@
+{
+  "question": "Patients aged 18+ at first metformin, with type 2 diabetes, with HbA1c > 5.7% on a later day than first metformin",
+  "count": 66,
+  "refused_small_count": false,
+  "min_count_rule": 10,
+  "stats": {
+    "patients": {
+      "rows": 3539,
+      "kept": 3539
+    },
+    "conditions": {
+      "rows": 35874,
+      "kept": 35874
+    },
+    "medications": {
+      "rows": 371210,
+      "kept": 371210
+    },
+    "observations": {
+      "rows": 1480409,
+      "kept": 1479160
+    }
+  },
+  "audit_summary": {
+    "observations.csv:duplicate_row": 1249
+  }
+}
