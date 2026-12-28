@@ -1,0 +1,35 @@
+DUMROO DEMO - Problem 3 Mini Clinical Data Platform (about 2 minutes)
+Record your screen, read these lines. Do not show the data folder or any patient row.
+
+[0:00] "Problem 3: turn messy patient CSVs into one clean, private dataset
+researchers can query. My pipeline is Python, standard library only, one command."
+
+[Show README run command]
+python3 src/pipeline.py --data <folder-with-4-csvs> --out output
+
+[0:25] "It loads all four files. Nothing is silently dropped: every rejected
+or removed row is recorded in audit.json with file, row number and reason,
+but no identifiers. On the real data it removed 1,249 exact duplicate
+observation rows and recorded every one."
+
+[Show output/result.json]
+[0:50] "The research question: adults with type 2 diabetes on metformin,
+HbA1c above 5.7 percent after their first metformin date. Answer: 66 patients.
+I verified it with a second independent script: 382 with diabetes,
+215 on metformin, 66 qualifying."
+
+[1:10] "Privacy: names, addresses and ID numbers never reach the output.
+Patient IDs become stable pseudonyms, so records still link across files.
+The query API returns counts only, never individual records, and refuses
+any count under 10."
+
+[Show terminal]
+python3 tests/test_bad_inputs.py
+python3 tests/test_query_api.py
+
+[1:35] "I broke my own pipeline four ways: HbA1c in the wrong unit,
+an impossible date, a record for an unknown patient, and a duplicate row.
+All are rejected or removed and recorded. A fifth test queries a rare
+diagnosis held by one patient: the API refuses instead of answering one."
+
+[1:55] "Limits are on the one-page design note, with my AI log. Thank you."
