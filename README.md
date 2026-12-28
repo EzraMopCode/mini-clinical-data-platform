@@ -72,10 +72,3 @@ round counts, and log and limit queries.
 - The query API reads the raw CSVs, not `clean.db`.
 - Built for this data size, not hospital scale.
 
-## AI log
-
-Used Muse to compare the problems, draft the pipeline, query API, tests and docs,
-and Claude to review the pipeline and write `src/export.py` (clean dataset and date
-shifting). Mistakes caught: the first drug parser read "24 HR Metformin" as "24",
-now fixed with a test; an early data download was truncated and re-downloaded;
-Claude's first scripts did not fit this project and were not used.
