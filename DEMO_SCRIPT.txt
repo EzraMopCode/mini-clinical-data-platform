@@ -1,35 +1,36 @@
 DUMROO DEMO - Problem 3 Mini Clinical Data Platform (about 2 minutes)
-Record your screen, read these lines. Do not show the data folder or any patient row.
+Do not show the data folder, .secret or any patient row.
 
-[0:00] "Problem 3: turn messy patient CSVs into one clean, private dataset
-researchers can query. My pipeline is Python, standard library only, one command."
+[0:00] "Problem 3: turn raw patient CSVs into a clean, private dataset
+researchers can query. My pipeline is Python, standard library only,
+one command."
 
-[Show README run command]
-python3 src/pipeline.py --data <folder-with-4-csvs> --out output
+[Run]
+python src/pipeline.py --data <folder-with-4-csvs> --out output
 
-[0:25] "It loads all four files. Nothing is silently dropped: every rejected
-or removed row is recorded in audit.json with file, row number and reason,
-but no identifiers. On the real data it removed 1,249 exact duplicate
-observation rows and recorded every one."
+[0:25] "It loads all four files. Rejected rows are recorded in audit.json
+with file, row number and reason, without identifiers. On this data it
+removed 1,249 duplicate observation rows."
 
-[Show output/result.json]
-[0:50] "The research question: adults with type 2 diabetes on metformin,
-HbA1c above 5.7 percent after their first metformin date. Answer: 66 patients.
-I verified it with a second independent script: 382 with diabetes,
-215 on metformin, 66 qualifying."
+[Show terminal result / output/result.json]
+[0:45] "The question: patients 18 or older at first metformin, with type 2
+diabetes, with HbA1c above 5.7 percent on a later day. The answer is 66."
 
-[1:10] "Privacy: names, addresses and ID numbers never reach the output.
-Patient IDs become stable pseudonyms, so records still link across files.
-The query API returns counts only, never individual records, and refuses
-any count under 10."
+[Show "Count after date shifting: 66"]
+[1:00] "Names, addresses and ID numbers are not copied into the clean
+dataset. Patient IDs are replaced with made-up IDs, and each patient's
+dates are shifted by the same amount in every file. Querying the shifted
+data still gives 66."
 
-[Show terminal]
-python3 tests/test_bad_inputs.py
-python3 tests/test_query_api.py
+[1:20] "The query API returns counts only and refuses counts under 10."
 
-[1:35] "I broke my own pipeline four ways: HbA1c in the wrong unit,
-an impossible date, a record for an unknown patient, and a duplicate row.
-All are rejected or removed and recorded. A fifth test queries a rare
-diagnosis held by one patient: the API refuses instead of answering one."
+[Run]
+python tests/test_bad_inputs.py
+python tests/test_query_api.py
 
-[1:55] "Limits are on the one-page design note, with my AI log. Thank you."
+[1:35] "I tested bad inputs: wrong HbA1c unit, an impossible date, an unknown
+patient and a duplicate row. A rare diagnosis query is refused."
+
+[1:50] "Limits: only HbA1c units are checked, the query API still reads the
+raw files, and protection against combined queries is described but not
+built. Details and my AI log are in the one-page note. Thank you."

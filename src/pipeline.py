@@ -1,35 +1,16 @@
-#!/usr/bin/env python3
-"""Mini Clinical Data Platform pipeline (Dumroo Hackathon Problem 3).
-
-One command:
-    python3 src/pipeline.py --data <folder-with-4-csvs> --out <output-folder>
-
-Rules (explained in README):
-- Ingestion: every rejected/removed row is recorded with a reason.
-- Normalization: dates -> YYYY-MM-DD (calendar date as written),
-  drug names -> generic lowercase name before any bracket/dose text,
-  HbA1c unit must be % (other units rejected, recorded).
-- Duplicates: exact duplicate rows removed, recorded.
-- Blank required fields: row rejected, recorded.
-- Unknown patient: row rejected, recorded.
-- Privacy: names/addresses/IDs never written to output; patient Id is
-  replaced by a stable pseudonym (salted SHA-256, first 12 hex chars).
-- Query: counts only; counts under 10 are refused.
-"""
 import argparse, csv, hashlib, json, os, re, sys
 from collections import Counter
 from datetime import date
 
-DIABETES_CODE = "44054006"      # SNOMED type 2 diabetes, shown as "Diabetes"
-HBA1C_CODE = "4548-4"           # LOINC HbA1c, %
+DIABETES_CODE = "44054006"
+HBA1C_CODE = "4548-4"
 MIN_COUNT = 10
-SALT = "dumroo-clinical-v1"     # demo salt; production: secret from env
+SALT = "dumroo-clinical-v1"
 
 def pseudonym(patient_id: str) -> str:
     return "P-" + hashlib.sha256((SALT + patient_id).encode()).hexdigest()[:12]
 
 def parse_date(value: str):
-    """Calendar date as written. Accepts YYYY-MM-DD and ISO timestamps."""
     if not value:
         return None
     m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", value.strip())
@@ -41,8 +22,7 @@ def parse_date(value: str):
         return None
 
 def generic_drug(description: str) -> str:
-    """'24 HR Metformin hydrochloride 500 MG...' -> 'metformin'.
-    Strip leading dose/form tokens (numbers, HR, ER...) then take first word."""
+
     words = [w for w in re.split(r"[^a-z0-9]+", (description or "").strip().lower()) if w]
     skip = {"hr", "er", "xr", "sr", "24", "12"}
     for w in words:
@@ -57,7 +37,7 @@ def age_years(born: date, on: date) -> int:
 
 class Audit:
     def __init__(self):
-        self.rejected = []          # {file, reason, row_number} - no identifiers
+        self.rejected = []
         self.counts = Counter()
     def reject(self, file, reason, row_number):
         self.rejected.append({"file": file, "reason": reason, "row": row_number})
@@ -65,15 +45,15 @@ class Audit:
 
 def read_csv(path):
     with open(path, newline="", encoding="utf-8-sig") as f:
-        yield from enumerate(csv.DictReader(f), start=2)  # row 1 = header
+        yield from enumerate(csv.DictReader(f), start=2)
 
 def run(data_dir: str, out_dir: str) -> dict:
     os.makedirs(out_dir, exist_ok=True)
     audit = Audit()
     stats = {}
 
-    # --- patients: keep only pseudonym + birth date ---
-    patients = {}   # original Id -> (pseudonym, birthdate)  [Id never output]
+
+    patients = {}
     seen = set()
     total = 0
     for row_no, row in read_csv(os.path.join(data_dir, "patients.csv")):
@@ -110,7 +90,6 @@ def run(data_dir: str, out_dir: str) -> dict:
             diabetes.add(pid)
     stats["conditions"] = {"rows": total, "kept": kept}
 
-    # --- medications: first metformin date per patient ---
     first_metformin = {}
     seen = set(); total = kept = 0
     for row_no, row in read_csv(os.path.join(data_dir, "medications.csv")):
@@ -192,6 +171,8 @@ def main():
     ap.add_argument("--out", default="output")
     args = ap.parse_args()
     result = run(args.data, args.out)
+    from export import export
+    export(args.data, args.out)
     print(json.dumps(result, indent=2))
     return 0
 
